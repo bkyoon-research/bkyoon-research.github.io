@@ -28,9 +28,9 @@ Collision Rendering: GPU-Accelerated Trajectory Planning on Sparse Voxel Radianc
 [Paper](https://arxiv.org/abs/2611.31658) / [Project Page](https://purduelamm.github.io/CollisionRendering_page/) / [Github](https://github.com/dbss1126/Collision_Rendering_public)
 
 <div class="publication-media">
-    <img src="imgs/overview_collision_rendering.webp"
-         alt="overview_collision_rendering"
-         loading="lazy">
+  <video autoplay loop muted playsinline style="width: 100%; height: auto; border-radius: 6px;">
+    <source src="imgs/planning_collision_rendering.webm" type="video/webm">
+  </video>
 </div>
 
 ---
