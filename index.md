@@ -19,6 +19,22 @@ Robot Perception · 3D Scene Reconstruction · Robot Learning · Dexterous Manip
 
 ## Publications
 
+### *Preprints*
+
+Collision Rendering: GPU-Accelerated Trajectory Planning on Sparse Voxel Radiance Fields with Risk-Bounded Collision Checking.  
+*arXiv preprint arXiv:2611.31658*, 2026.  
+**B. Yoon**, H. G. Lee, H. Lee, Y. Sim, D. S. Bae, M. B.-G. Jun.  
+
+[Paper](https://arxiv.org/abs/2611.31658) / [Project Page](https://purduelamm.github.io/CollisionRendering_page/) / [Github](https://github.com/dbss1126/Collision_Rendering_public)
+
+<div class="publication-media">
+    <img src="imgs/overview_collision_rendering.webp"
+         alt="overview_collision_rendering"
+         loading="lazy">
+</div>
+
+---
+
 ### *Journal Articles*
 
 Toward Provably Safe AI-Driven Perception and Motion Planning for Robotic Manufacturing: A Review.  
